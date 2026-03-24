@@ -1,5 +1,5 @@
 # LEDGRPAY — Principal Architect Context Brief
-# CORTEX v12.0 · FinTech Digital Wallet
+# CORTEX v14.1 · FinTech Digital Wallet
 # Last verified: 2026-03-14
 
 ## 0. SNAPSHOT
@@ -79,7 +79,7 @@ Multi-table ops: ALWAYS `$transaction` · Errors: P2002→409 · P2025→404
 
 ## 6. GOVERNANCE
 
-CORTEX v12.0 governs all AI work.
+CORTEX v14.1 governs all AI work.
 Every session: `/cert-session` · Every commit: `/cert-commit`
 Score: N/A → ALLOW (run `/cert-verify` after first code)
 Domain adapter: `fintech-ledger`
